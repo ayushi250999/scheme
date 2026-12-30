@@ -1,0 +1,550 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props" Condition="Exists('packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props')" />
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>
+    </ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{9B93EC85-3082-4A5D-BE66-74B4BD8B5CCD}</ProjectGuid>
+    <ProjectTypeGuids>{349c5851-65df-11da-9384-00065b846f21};{fae04ec0-301f-11d3-bf4b-00c04f79efbc}</ProjectTypeGuids>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Scheme</RootNamespace>
+    <AssemblyName>Scheme</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <UseIISExpress>true</UseIISExpress>
+    <Use64BitIISExpress />
+    <IISExpressSSLPort />
+    <IISExpressAnonymousAuthentication />
+    <IISExpressWindowsAuthentication />
+    <IISExpressUseClassicPipelineMode />
+    <UseGlobalApplicationHostFile />
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.EnterpriseServices" />
+    <Reference Include="System.Web.DynamicData" />
+    <Reference Include="System.Web.Entity" />
+    <Reference Include="System.Web.ApplicationServices" />
+    <Reference Include="Microsoft.Web.Infrastructure, Version=1.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <Private>True</Private>
+      <HintPath>packages\Microsoft.Web.Infrastructure.1.0.0.0\lib\net40\Microsoft.Web.Infrastructure.dll</HintPath>
+    </Reference>
+    <Reference Include="AspNet.ScriptManager.bootstrap">
+      <HintPath>packages\AspNet.ScriptManager.bootstrap.3.4.1\lib\net45\AspNet.ScriptManager.bootstrap.dll</HintPath>
+    </Reference>
+    <Reference Include="AspNet.ScriptManager.jQuery">
+      <HintPath>packages\AspNet.ScriptManager.jQuery.3.4.1\lib\net45\AspNet.ScriptManager.jQuery.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ScriptManager.MSAjax">
+      <HintPath>packages\Microsoft.AspNet.ScriptManager.MSAjax.5.0.0\lib\net45\Microsoft.ScriptManager.MSAjax.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ScriptManager.WebForms">
+      <HintPath>packages\Microsoft.AspNet.ScriptManager.WebForms.5.0.0\lib\net45\Microsoft.ScriptManager.WebForms.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.Optimization, Version=1.1.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35">
+      <HintPath>packages\Microsoft.AspNet.Web.Optimization.1.1.3\lib\net40\System.Web.Optimization.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json">
+      <HintPath>packages\Newtonsoft.Json.12.0.2\lib\net45\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="WebGrease">
+      <Private>True</Private>
+      <HintPath>packages\WebGrease.1.6.0\lib\WebGrease.dll</HintPath>
+    </Reference>
+    <Reference Include="Antlr3.Runtime">
+      <Private>True</Private>
+      <HintPath>packages\Antlr.3.5.0.2\lib\Antlr3.Runtime.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.AspNet.Web.Optimization.WebForms">
+      <Private>True</Private>
+      <HintPath>packages\Microsoft.AspNet.Web.Optimization.WebForms.1.1.3\lib\net45\Microsoft.AspNet.Web.Optimization.WebForms.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.AspNet.FriendlyUrls">
+      <HintPath>packages\Microsoft.AspNet.FriendlyUrls.Core.1.0.2\lib\net45\Microsoft.AspNet.FriendlyUrls.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.CodeDom.Providers.DotNetCompilerPlatform">
+      <HintPath>packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\lib\net45\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Admin\AddCafe.aspx" />
+    <Content Include="Admin\AddCafeLogin.aspx" />
+    <Content Include="Admin\AddDocType.aspx" />
+    <Content Include="Admin\addmahasarathirecord.aspx" />
+    <Content Include="Admin\AddScheme.aspx" />
+    <Content Include="Admin\AssignPermissions.aspx" />
+    <Content Include="Admin\Banner.aspx" />
+    <Content Include="Admin\CSS\banner.css" />
+    <Content Include="Admin\CSS\dashboard.css" />
+    <Content Include="Admin\CSS\documententry.css" />
+    <Content Include="Admin\CSS\documentlist.css" />
+    <Content Include="Admin\CSS\downloadform.css" />
+    <Content Include="Admin\CSS\Editprofile.css" />
+    <Content Include="Admin\CSS\editscheme.css" />
+    <Content Include="Admin\CSS\editschemedetail.css" />
+    <Content Include="Admin\CSS\form.css" />
+    <Content Include="Admin\CSS\managerbanner.css" />
+    <Content Include="Admin\CSS\mararthisarthiform.css" />
+    <Content Include="Admin\CSS\master.css" />
+    <Content Include="Admin\CSS\printform.css" />
+    <Content Include="Admin\CSS\printmahasarthi.css" />
+    <Content Include="Admin\CSS\schemedetail.css" />
+    <Content Include="Admin\Dashboard.aspx" />
+    <Content Include="Admin\DocumentEntry.aspx" />
+    <Content Include="Admin\DocumentEntryEdit.aspx" />
+    <Content Include="Admin\DocumentList.aspx" />
+    <Content Include="Admin\DownloadForm.aspx" />
+    <Content Include="Admin\EditProfile.aspx" />
+    <Content Include="Admin\EditScheme.aspx" />
+    <Content Include="Admin\EditSchemeDetails.aspx" />
+    <Content Include="Admin\EntryReceipt.aspx" />
+    <Content Include="Admin\farmer_id_DownloadForm.aspx" />
+    <Content Include="Admin\farmer_id_form.aspx" />
+    <Content Include="Admin\farmer_id_PrintForm.aspx" />
+    <Content Include="Admin\Form.aspx" />
+    <Content Include="Admin\Images\header-info.jpeg" />
+    <Content Include="Admin\Images\header-top.jpeg" />
+    <Content Include="Admin\Images\merged_images.jpeg" />
+    <Content Include="Admin\ManageBanners.aspx" />
+    <Content Include="Admin\ManageCafes.aspx" />
+    <Content Include="Admin\PrintForm.aspx" />
+    <Content Include="Admin\PrintMahasarathiCard.aspx" />
+    <Content Include="Admin\Receipt.aspx" />
+    <Content Include="Admin\SchemeDetails.aspx" />
+    <Content Include="Admin\ShareBanner.aspx" />
+    <Content Include="Admin\ViewEntries.aspx" />
+    <Content Include="Content\bootstrap-theme.css" />
+    <Content Include="Content\bootstrap-theme.min.css" />
+    <Content Include="Content\bootstrap.css" />
+    <Content Include="Content\bootstrap.min.css" />
+    <Content Include="Content\Site.css" />
+    <Content Include="favicon.ico" />
+    <Content Include="fonts\glyphicons-halflings-regular.svg" />
+    <Content Include="ForgotPassword.aspx" />
+    <Content Include="FORMPHOTO\Animal Husbandry.jpg" />
+    <Content Include="FORMPHOTO\ApicultureBeekeeping.jpg" />
+    <Content Include="FORMPHOTO\Aquaculture.jpg" />
+    <Content Include="FORMPHOTO\Crop cultivation.jpg" />
+    <Content Include="FORMPHOTO\cropcultivation.jpg" />
+    <Content Include="FORMPHOTO\Dairy Farming.jpg" />
+    <Content Include="FORMPHOTO\default-user.png" />
+    <Content Include="FORMPHOTO\Fishing.jpg" />
+    <Content Include="FORMPHOTO\Floriculture.jpg" />
+    <Content Include="FORMPHOTO\Fodder Cultivation.jpg" />
+    <Content Include="FORMPHOTO\Forestproducecollectionsale.jpg" />
+    <Content Include="FORMPHOTO\Horticulture.jpg" />
+    <Content Include="FORMPHOTO\Land worked on rent, share or after relocation or agricultural labour..jpg" />
+    <Content Include="FORMPHOTO\Livestock Rearing.jpg" />
+    <Content Include="FORMPHOTO\Poultry Farming.jpg" />
+    <Content Include="FORMPHOTO\Processingvaluadditionoffarmproduce.jpg" />
+    <Content Include="FORMPHOTO\seed cultivation.jpg" />
+    <Content Include="FORMPHOTO\Sericulture.jpg" />
+    <Content Include="FORMPHOTO\Vermiculture.jpg" />
+    <Content Include="Global.asax" />
+    <Content Include="fonts\glyphicons-halflings-regular.woff2" />
+    <Content Include="fonts\glyphicons-halflings-regular.woff" />
+    <Content Include="fonts\glyphicons-halflings-regular.ttf" />
+    <Content Include="fonts\glyphicons-halflings-regular.eot" />
+    <Content Include="Content\bootstrap.min.css.map" />
+    <Content Include="Content\bootstrap.css.map" />
+    <Content Include="Content\bootstrap-theme.min.css.map" />
+    <Content Include="Content\bootstrap-theme.css.map" />
+    <Content Include="Admin\AdminMasterPage.Master" />
+    <Content Include="Images\awas.webp" />
+    <Content Include="Admin\OgImage.ashx" />
+    <None Include="Scripts\jquery-3.4.1.intellisense.js" />
+    <Content Include="Home.aspx" />
+    <Content Include="Images\awas.jpg" />
+    <Content Include="Images\ayushman.jpg" />
+    <Content Include="Images\beti.jpg" />
+    <Content Include="Images\DCM.jpg" />
+    <Content Include="Images\default-scheme.png.png" />
+    <Content Include="Images\deputyCm.png" />
+    <Content Include="Images\download %281%29.gif" />
+    <Content Include="Images\download %282%29.gif" />
+    <Content Include="Images\download.gif" />
+    <Content Include="Images\emb.png" />
+    <Content Include="Images\Governor-Photo.jpg" />
+    <Content Include="Images\logo_MH.png" />
+    <Content Include="Images\National-Scholarship-Portal-2025-1.jpg" />
+    <Content Include="Images\OIP.jpg" />
+    <Content Include="Images\placeholder.png" />
+    <Content Include="Images\pmkisan.png" />
+    <Content Include="Images\Profile\1_admin.jpg" />
+    <Content Include="Images\schemelogos.png" />
+    <Content Include="Images\Schemes\1007_c.jpg" />
+    <Content Include="Images\Schemes\12_Beti_Bachao_Beti_Padhao.jpg" />
+    <Content Include="Images\Schemes\7_Ayushman_Bharat_–_PM-JAY.jpeg" />
+    <Content Include="Images\Soil-health-card-shc-16-320.jpg" />
+    <Content Include="Images\sunetrapawar-img.jpg" />
+    <Content Include="Images\ujwala.jpg" />
+    <Content Include="Login.aspx" />
+    <Content Include="scanner.html" />
+    <Content Include="Scripts\bootstrap.js" />
+    <Content Include="Scripts\bootstrap.min.js" />
+    <Content Include="Scripts\jquery-3.4.1.js" />
+    <Content Include="Scripts\jquery-3.4.1.min.js" />
+    <Content Include="Scripts\jquery-3.4.1.slim.js" />
+    <Content Include="Scripts\jquery-3.4.1.slim.min.js" />
+    <Content Include="Scripts\modernizr-2.8.3.js" />
+    <Content Include="WebForms\DetailsView.js" />
+    <Content Include="WebForms\Focus.js" />
+    <Content Include="WebForms\GridView.js" />
+    <Content Include="WebForms\Menu.js" />
+    <Content Include="WebForms\MenuStandards.js" />
+    <Content Include="WebForms\MSAjax\MicrosoftAjax.js" />
+    <Content Include="WebForms\MSAjax\MicrosoftAjaxApplicationServices.js" />
+    <Content Include="WebForms\MSAjax\MicrosoftAjaxComponentModel.js" />
+    <Content Include="WebForms\MSAjax\MicrosoftAjaxCore.js" />
+    <Content Include="WebForms\MSAjax\MicrosoftAjaxGlobalization.js" />
+    <Content Include="WebForms\MSAjax\MicrosoftAjaxHistory.js" />
+    <Content Include="WebForms\MSAjax\MicrosoftAjaxNetwork.js" />
+    <Content Include="WebForms\MSAjax\MicrosoftAjaxSerialization.js" />
+    <Content Include="WebForms\MSAjax\MicrosoftAjaxTimer.js" />
+    <Content Include="WebForms\MSAjax\MicrosoftAjaxWebForms.js" />
+    <Content Include="WebForms\MSAjax\MicrosoftAjaxWebServices.js" />
+    <Content Include="WebForms\SmartNav.js" />
+    <Content Include="WebForms\TreeView.js" />
+    <Content Include="WebForms\WebForms.js" />
+    <Content Include="WebForms\WebParts.js" />
+    <Content Include="WebForms\WebUIValidation.js" />
+    <Content Include="ViewSwitcher.ascx" />
+    <Content Include="Web.config" />
+    <Content Include="Bundle.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Admin\AddCafe.aspx.cs">
+      <DependentUpon>AddCafe.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\AddCafe.aspx.designer.cs">
+      <DependentUpon>AddCafe.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\AddCafeLogin.aspx.cs">
+      <DependentUpon>AddCafeLogin.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\AddCafeLogin.aspx.designer.cs">
+      <DependentUpon>AddCafeLogin.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\AddDocType.aspx.cs">
+      <DependentUpon>AddDocType.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\AddDocType.aspx.designer.cs">
+      <DependentUpon>AddDocType.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\addmahasarathirecord.aspx.cs">
+      <DependentUpon>addmahasarathirecord.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\addmahasarathirecord.aspx.designer.cs">
+      <DependentUpon>addmahasarathirecord.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\AddScheme.aspx.cs">
+      <DependentUpon>AddScheme.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\AddScheme.aspx.designer.cs">
+      <DependentUpon>AddScheme.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\AdminMasterPage.Master.cs">
+      <DependentUpon>AdminMasterPage.Master</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\AdminMasterPage.Master.designer.cs">
+      <DependentUpon>AdminMasterPage.Master</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\AssignPermissions.aspx.cs">
+      <DependentUpon>AssignPermissions.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\AssignPermissions.aspx.designer.cs">
+      <DependentUpon>AssignPermissions.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\Banner.aspx.cs">
+      <DependentUpon>Banner.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\Banner.aspx.designer.cs">
+      <DependentUpon>Banner.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\BannerBuilder.cs" />
+    <Compile Include="Admin\Dashboard.aspx.cs">
+      <DependentUpon>Dashboard.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\Dashboard.aspx.designer.cs">
+      <DependentUpon>Dashboard.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\DocumentEntry.aspx.cs">
+      <DependentUpon>DocumentEntry.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\DocumentEntry.aspx.designer.cs">
+      <DependentUpon>DocumentEntry.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\DocumentEntryEdit.aspx.cs">
+      <DependentUpon>DocumentEntryEdit.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\DocumentEntryEdit.aspx.designer.cs">
+      <DependentUpon>DocumentEntryEdit.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\DocumentList.aspx.cs">
+      <DependentUpon>DocumentList.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\DocumentList.aspx.designer.cs">
+      <DependentUpon>DocumentList.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\DownloadForm.aspx.cs">
+      <DependentUpon>DownloadForm.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\DownloadForm.aspx.designer.cs">
+      <DependentUpon>DownloadForm.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\EditProfile.aspx.cs">
+      <DependentUpon>EditProfile.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\EditProfile.aspx.designer.cs">
+      <DependentUpon>EditProfile.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\EditScheme.aspx.cs">
+      <DependentUpon>EditScheme.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\EditScheme.aspx.designer.cs">
+      <DependentUpon>EditScheme.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\EditSchemeDetails.aspx.cs">
+      <DependentUpon>EditSchemeDetails.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\EditSchemeDetails.aspx.designer.cs">
+      <DependentUpon>EditSchemeDetails.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\EntryReceipt.aspx.cs">
+      <DependentUpon>EntryReceipt.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\EntryReceipt.aspx.designer.cs">
+      <DependentUpon>EntryReceipt.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\FarmerIdHelper.cs" />
+    <Compile Include="Admin\farmer_id_DownloadForm.aspx.cs">
+      <DependentUpon>farmer_id_DownloadForm.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\farmer_id_DownloadForm.aspx.designer.cs">
+      <DependentUpon>farmer_id_DownloadForm.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\farmer_id_form.aspx.cs">
+      <DependentUpon>farmer_id_form.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\farmer_id_form.aspx.designer.cs">
+      <DependentUpon>farmer_id_form.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\farmer_id_PrintForm.aspx.cs">
+      <DependentUpon>farmer_id_PrintForm.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\farmer_id_PrintForm.aspx.designer.cs">
+      <DependentUpon>farmer_id_PrintForm.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\Form.aspx.cs">
+      <DependentUpon>Form.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\Form.aspx.designer.cs">
+      <DependentUpon>Form.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\ManageBanners.aspx.cs">
+      <DependentUpon>ManageBanners.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\ManageBanners.aspx.designer.cs">
+      <DependentUpon>ManageBanners.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\ManageCafes.aspx.cs">
+      <DependentUpon>ManageCafes.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\ManageCafes.aspx.designer.cs">
+      <DependentUpon>ManageCafes.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\PrintForm.aspx.cs">
+      <DependentUpon>PrintForm.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\PrintForm.aspx.designer.cs">
+      <DependentUpon>PrintForm.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\PrintMahasarathiCard.aspx.cs">
+      <DependentUpon>PrintMahasarathiCard.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\PrintMahasarathiCard.aspx.designer.cs">
+      <DependentUpon>PrintMahasarathiCard.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\Receipt.aspx.cs">
+      <DependentUpon>Receipt.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\Receipt.aspx.designer.cs">
+      <DependentUpon>Receipt.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\SchemeDetails.aspx.cs">
+      <DependentUpon>SchemeDetails.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\SchemeDetails.aspx.designer.cs">
+      <DependentUpon>SchemeDetails.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\ShareBanner.aspx.cs">
+      <DependentUpon>ShareBanner.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\ShareBanner.aspx.designer.cs">
+      <DependentUpon>ShareBanner.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\ViewEntries.aspx.cs">
+      <DependentUpon>ViewEntries.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\ViewEntries.aspx.designer.cs">
+      <DependentUpon>ViewEntries.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="App_Start\BundleConfig.cs" />
+    <Compile Include="App_Start\RouteConfig.cs" />
+    <Compile Include="ForgotPassword.aspx.cs">
+      <DependentUpon>ForgotPassword.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ForgotPassword.aspx.designer.cs">
+      <DependentUpon>ForgotPassword.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Global.asax.cs">
+      <DependentUpon>Global.asax</DependentUpon>
+    </Compile>
+    <Compile Include="Home.aspx.cs">
+      <DependentUpon>Home.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Home.aspx.designer.cs">
+      <DependentUpon>Home.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Login.aspx.cs">
+      <DependentUpon>Login.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Login.aspx.designer.cs">
+      <DependentUpon>Login.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="ViewSwitcher.ascx.cs">
+      <DependentUpon>ViewSwitcher.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ViewSwitcher.ascx.designer.cs">
+      <DependentUpon>ViewSwitcher.ascx</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="App_Data\" />
+    <Folder Include="CyberCafe\" />
+    <Folder Include="NewFolder1\" />
+    <Folder Include="Uploads\Templates\" />
+    <Folder Include="Uploads\WomanFarmerPhotos\" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="packages.config" />
+    <Content Include="Scripts\jquery-3.4.1.slim.min.map" />
+    <Content Include="Scripts\jquery-3.4.1.min.map" />
+    <None Include="Web.Debug.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </None>
+    <None Include="Web.Release.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </None>
+  </ItemGroup>
+  <PropertyGroup>
+    <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
+    <VSToolsPath Condition="'$(VSToolsPath)' == ''">$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)</VSToolsPath>
+  </PropertyGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+  <Import Project="$(VSToolsPath)\WebApplications\Microsoft.WebApplication.targets" Condition="'$(VSToolsPath)' != ''" />
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v10.0\WebApplications\Microsoft.WebApplication.targets" Condition="false" />
+  <ProjectExtensions>
+    <VisualStudio>
+      <FlavorProperties GUID="{349c5851-65df-11da-9384-00065b846f21}">
+        <WebProjectProperties>
+          <UseIIS>True</UseIIS>
+          <AutoAssignPort>True</AutoAssignPort>
+          <DevelopmentServerPort>58419</DevelopmentServerPort>
+          <DevelopmentServerVPath>/</DevelopmentServerVPath>
+          <IISUrl>http://localhost:58419/</IISUrl>
+          <NTLMAuthentication>False</NTLMAuthentication>
+          <UseCustomServer>False</UseCustomServer>
+          <CustomServerUrl>
+          </CustomServerUrl>
+          <SaveServerSettingsInUserFile>False</SaveServerSettingsInUserFile>
+        </WebProjectProperties>
+      </FlavorProperties>
+    </VisualStudio>
+  </ProjectExtensions>
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>This project references NuGet package(s) that are missing on this computer. Use NuGet Package Restore to download them.  For more information, see http://go.microsoft.com/fwlink/?LinkID=322105. The missing file is {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props')" Text="$([System.String]::Format('$(ErrorText)', 'packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props'))" />
+  </Target>
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>
